@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8 4 112 112" width="128" height="128">
+  <title>FocusFlow brain favicon</title>
+  <g stroke="#17483F" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Small red focus marker -->
+    <path d="M64 7 L56.5 19.5 H71.5 Z" fill="#E34B32" stroke="none"/>
+    <!-- Brain silhouette -->
+    <path d="
+      M62 37
+      C55 28 42 29 36 37
+      C25 36 18 44 19 54
+      C10 59 10 72 18 78
+      C15 89 22 98 33 98
+      C37 109 50 112 59 105
+      C61 104 63 101 64 98
+      C65 101 67 104 69 105
+      C78 112 91 109 95 98
+      C106 98 113 89 110 78
+      C118 72 118 59 109 54
+      C110 44 103 36 92 37
+      C86 29 73 28 66 37
+      C65 38 63 38 62 37 Z"
+      fill="#F6A18F" stroke-width="4.5"/>
+    <!-- Soft inner lobes -->
+    <path d="M63.5 40 C58 34 49 34 44 40 C38 39 31 44 32 51 C25 55 25 64 32 68 C28 77 34 85 42 84 C44 93 53 97 61 91"
+      fill="#FFB6A5" stroke="none"/>
+    <path d="M64.5 40 C70 34 79 34 84 40 C90 39 97 44 96 51 C103 55 103 64 96 68 C100 77 94 85 86 84 C84 93 75 97 67 91"
+      fill="#FFB6A5" stroke="none"/>
+    <!-- Central division -->
+    <path d="M64 39 C63 53 65 72 64 96" fill="none" stroke-width="3.4"/>
+    <!-- Brain folds -->
+    <g fill="none" stroke-width="3.6">
+      <path d="M43 48 C51 47 54 54 50 59 C47 63 40 62 37 58"/>
+      <path d="M37 73 C43 68 51 70 53 77 C54 82 50 86 45 86"/>
+      <path d="M85 48 C77 47 74 54 78 59 C81 63 88 62 91 58"/>
+      <path d="M91 73 C85 68 77 70 75 77 C74 82 78 86 83 86"/>
+      <path d="M52 39 C48 42 48 45 50 48"/>
+      <path d="M76 39 C80 42 80 45 78 48"/>
+    </g>
+  </g>
+</svg>
