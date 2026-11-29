@@ -1,0 +1,6 @@
+# מה לא להעלות ל-Cloud Build (gcloud builds submit). הבנייה מתקינה ובונה בעצמה.
+.gcloudignore
+node_modules/
+dist/
+.env
+*.tsbuildinfo
