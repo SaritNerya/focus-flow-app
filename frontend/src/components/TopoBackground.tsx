@@ -8,6 +8,10 @@ const TIME_SCALE = 4000;             // t = זמן / 4000
 const DRAW_MS = 900;                 // אנימציית הכניסה של כל טבעת
 const DRAW_STAGGER_MS = 25;
 const MAX_RINGS = Math.max(...PEAKS.map((p) => p.rings));
+// הקווים עדינים בכוונה: רקע שנוכח אבל לא מושך את העין מהתוכן
+const MAJOR_OPACITY = 0.22;
+const MINOR_OPACITY = 0.09;
+const MAJOR_WIDTH = 1.3;
 
 const RINGS = PEAKS.flatMap((peak) => Array.from({ length: peak.rings }, (_, ring) => ({ peak, ring })));
 
@@ -94,8 +98,8 @@ export default function TopoBackground() {
             key={i}
             ref={(el) => { paths.current[i] = el; }}
             pathLength={1}
-            strokeWidth={major ? 1.6 : 1}
-            strokeOpacity={(major ? 0.55 : 0.22) * intensity}
+            strokeWidth={major ? MAJOR_WIDTH : 1}
+            strokeOpacity={(major ? MAJOR_OPACITY : MINOR_OPACITY) * intensity}
             style={{ "--ring": ring } as CSSProperties}
           />
         );
